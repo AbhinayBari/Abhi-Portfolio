@@ -1,7 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&display=swap');
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
 body{
+    margin: 0;
+    width: 100%;
+    min-width: 320px;
+    overflow-x: clip;
     font-family: 'Julius Sans One', sans-serif;
 }
 
@@ -34,5 +43,10 @@ h1,h2,h3,h4{
     box-shadow: 0 8px 15px rgba(7, 156, 206, 0.25),
                 0 18px 35px rgba(7, 193, 222, 0.35),
                 0 30px 60px rgba(7, 176, 237, 0.396);   
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 

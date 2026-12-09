@@ -5,7 +5,7 @@ const Work = () => {
     <div id="work" className="py-20 bg-[#05051f]">
       <div className="max-w-7xl mx-auto px-6 py-4">
 
-        <div className="mb-16 text-center bg-[#05051f]">
+        <div className="mb-16 text-center bg-[#05051f] animate-pulse">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
             Featured <span className="text-cyan-500">Projects</span>
           </h2>

@@ -101,13 +101,15 @@
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 768px) {
   .electric-ring {
-    width: 260px;
+    width: min(100%, 280px);
+    margin-inline:auto;
   }
 }
 
 
 .about-image{
- transform: translateX(-90px);
+ transform:none;
+ width:min(100%, 320px);
 }

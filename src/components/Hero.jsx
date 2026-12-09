@@ -12,7 +12,7 @@ const Hero = () => {
 
           {/* Left Content */}
           <div className="text-center md:text-left">
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-zinc-800 dark:text-white mb-6">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-zinc-800 dark:text-white mb-6 via-purple-500 to-pink-500 bg-gradient-to-r text-transparent bg-clip-text text-transparent animate-pulse">
               <span>
                 MERN FULL STACK
               </span>
@@ -54,8 +54,8 @@ const Hero = () => {
           </div>
 
           {/* Right Image */}
-          <div className="flex justify-center md:justify-center  electric-ring translate-x-45 animate-bounce">
-            <div className="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden img-shadow electric-border">
+          <div className="flex justify-center md:justify-center w-full min-w-0 electric-ring md:translate-x-0 animate-pulse">
+            <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-96 lg:h-96 rounded-full overflow-hidden img-shadow electric-border">
 
               {/* Profile Image */}
               <div className="electric-photo ">
