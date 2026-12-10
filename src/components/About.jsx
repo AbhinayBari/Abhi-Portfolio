@@ -34,8 +34,8 @@ const About = () => {
                         }
                     </div>
                 </div>
-                <div className="flex justify-center md:justify-center electric-ring translate-x-45 animate-pulse">
-                    <div div className="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden img-shadow electric-border about-image">
+                <div className="flex justify-center md:justify-center electric-ring translate-x-30 animate-pulse">
+                    <div div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden img-shadow electric-border about-image">
                     < div className="electric-photo">
                         <img className="w-full h-full object-cover "
                         src={assets.Abhinay} alt="Abhinay"/>
