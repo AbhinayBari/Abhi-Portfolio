@@ -113,3 +113,14 @@
  transform:none;
  width:min(100%, 320px);
 }
+
+.button-action{
+  font-size: 12px;
+  padding:14px;
+
+}
+
+.font{
+  font-size:x;
+  margin-right: 23px;
+}

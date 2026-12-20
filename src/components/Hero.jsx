@@ -12,8 +12,8 @@ const Hero = () => {
 
           {/* Left Content */}
           <div className="text-center md:text-left">
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-zinc-800 dark:text-white mb-6 via-purple-500 to-pink-500 bg-gradient-to-r text-transparent bg-clip-text text-transparent animate-pulse">
-              <span>
+            <h1 className=" md:text-6xl lg:text-7xl font-bold text-zinc-800 dark:text-white mb-6 via-purple-500 to-pink-500 bg-gradient-to-r text-transparent bg-clip-text text-transparent animate-pulse">
+              <span className="font">
                 MERN stack
               </span>
               <br />

@@ -45,7 +45,7 @@ export const projectData = [
     {
         title: 'Portfolio',
         description: 'Immersive Build My Personal Porfolio tailwind and react',
-        image: 'https://images-platform.99static.com/QfA3hy0kI2_mRUqAWb_f70lPSc8=/127x158:1128x1159/500x500/top/smart/99designs-contests-attachments/131/131570/attachment_131570475',
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2XNTMxgUG2Tel-xDleWhUSdoZyQDpUPBu62nqr5kR_Q&s=10',
         tech: ['Html', 'CSS', 'TailWind.CSS', 'React.js'],
         liveLink:"https://abhi-portfolio-sandy.vercel.app/"
     },
